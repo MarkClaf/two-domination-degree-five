@@ -14,7 +14,7 @@
 
 Let $`G=(V,E)`$ be a finite simple undirected graph of order $`n>0`$. A set $`D\subseteq V`$ is *2-dominating* if $`|N(v)\cap D|\ge 2`$ for every $`v\in V\setminus D`$. Write $`\gamma_2(G)`$ for the minimum size of such a set.
 
-A result of Caro and Roditty [3] gives $`\gamma_2(G)\le n/2`$ for $`\delta(G)\ge3`$. Equality is possible even at minimum degree four [1]. Indeed, take two copies of $`K_4`$ joined by a perfect matching. If three vertices are selected, one copy contains at most one of them. With none selected there, each vertex has at most one selected neighbor. With one selected there, all three remaining vertices would need their matching partners, but only two are selected. Selecting one whole copy suffices.
+A result of Caro and Roditty [3] gives $`\gamma_2(G)\le n/2`$ for $`\delta(G)\ge3`$. Equality is possible even at minimum degree four [1]. Indeed, take two copies of $`K_4`$ joined by a perfect matching. If three vertices are selected, one copy contains at most one of them. With none selected there, each vertex has at most one selected neighbor. With one selected there, all three remaining vertices would need their matching partners, but only two are selected. Conversely, selecting two vertices in each copy suffices: every unselected vertex has two selected neighbors within its own copy.
 
 Bujtás and Jaskó [1] obtained a uniform bound below $`n/2`$ for minimum degree at least six by a weight assignment method. We prove that five already suffices.
 

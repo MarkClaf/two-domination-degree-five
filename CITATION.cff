@@ -5,7 +5,7 @@ authors:
   - family-names: Claf
     given-names: Mark
     orcid: "https://orcid.org/0009-0009-3269-1102"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-29
 url: "https://github.com/MarkClaf/two-domination-degree-five"
 keywords:

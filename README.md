@@ -14,7 +14,9 @@ The proof uses an elementary maximum-cut argument, improving exchanges, and inde
 
 ## Manuscript
 
-| Language | Read online | Original PDF | LaTeX source |
+**Correction (v1.0.1).** Section 1 now correctly selects two vertices in each copy of the `K_4` prism. The theorem and its proof are unchanged. See [Erratum](ERRATA.md).
+
+| Language | Read online | PDF | LaTeX source |
 | --- | --- | --- | --- |
 | English | [Read the full proof](paper/two-domination-en.md) | [PDF](paper/two-domination-en.pdf) | [Source](paper/two-domination-en.tex) |
 | 简体中文 | [阅读完整证明](paper/two-domination-zh-CN.md) | [PDF](paper/two-domination-zh-CN.pdf) | [源码](paper/two-domination-zh-CN.tex) |

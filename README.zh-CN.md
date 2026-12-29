@@ -14,7 +14,9 @@ $$\gamma_2(G) \le \left(\frac12-10^{-10}\right)n.$$
 
 ## 论文
 
-| 语言 | 在线全文 | PDF 原版 | LaTeX 源码 |
+**勘误（v1.0.1）。** 第一节的两个完全图经完美匹配连接的示例，现改为两侧各选两个顶点。主要定理及其证明不变。详见[勘误](ERRATA.md)。
+
+| 语言 | 在线全文 | PDF | LaTeX 源码 |
 | --- | --- | --- | --- |
 | 简体中文 | [阅读完整证明](paper/two-domination-zh-CN.md) | [PDF](paper/two-domination-zh-CN.pdf) | [源码](paper/two-domination-zh-CN.tex) |
 | English | [Read the full proof](paper/two-domination-en.md) | [PDF](paper/two-domination-en.pdf) | [Source](paper/two-domination-en.tex) |
