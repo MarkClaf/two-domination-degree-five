@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you refer to this preprint, please cite the manuscript below."
+title: "A uniform gap below one half for 2-domination in graphs of minimum degree at least five"
+authors:
+  - family-names: Claf
+    given-names: Mark
+    orcid: "https://orcid.org/0009-0009-3269-1102"
+version: "1.0.0"
+date-released: 2026-12-29
+url: "https://github.com/MarkClaf/two-domination-degree-five"
+keywords:
+  - graph theory
+  - 2-domination
+  - minimum degree
+  - maximum cut
+  - probabilistic method
+preferred-citation:
+  type: unpublished
+  title: "A uniform gap below one half for 2-domination in graphs of minimum degree at least five"
+  authors:
+    - family-names: Claf
+      given-names: Mark
+      orcid: "https://orcid.org/0009-0009-3269-1102"
+  year: 2026
+  url: "https://github.com/MarkClaf/two-domination-degree-five"
