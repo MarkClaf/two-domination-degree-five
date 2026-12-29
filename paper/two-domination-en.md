@@ -63,7 +63,7 @@ Each vertex outside $`M`$ has at most one neighbor on its own side. Otherwise de
 **Lemma 3 (Local structure).** For every vertex $`b`$, the type $`P`$ vertices in $`N_{\times}(b)\cap H_1`$ form a clique of size at most two. For distinct vertices $`b,c`$ on the same side,
 
 ```math
-|N_{\times}(b)\capN_{\times}(c)\cap H_2|\le2 .\qquad (2)
+|N_{\times}(b)\cap N_{\times}(c)\cap H_2|\le2 .\qquad (2)
 ```
 
 **Proof.** If two such type $`P`$ vertices are nonadjacent, delete them and add $`b`$. Each keeps its partner. Opposite vertices in $`M`$ are protected, and the others lose at most two of at least four cross-neighbors. This exchange avoids $`M`$ in its deletions, a contradiction. The clique has size at most two because each member has only one partner.
@@ -88,9 +88,20 @@ X=\{b,c_{uv},c_{uw},c_{vw}\},\qquad Z=\{u,v,w\}.
 
 This reverses the preceding exchange direction (Figure 1). Each vertex of $`X`$ has at least two neighbors in $`Z`$. It remains to check the vertices on the opposite side outside $`Z`$.
 
-![Reverse exchange graph / 反向交换示意图](reverse-exchange.svg)
+<img src="reverse-exchange.png" width="320" alt="Reverse exchange graph">
+
+[Vector figure (SVG)](reverse-exchange.svg)
 
 **Figure 1.** The reverse exchange. Filled vertices form $`X`$ and open vertices form $`Z`$. Each side of the outer triangle represents a path of length two through a distinct center. Only the required edges are shown.
+
+The incidences shown in the figure are:
+
+| Filled vertex | Adjacent open vertices |
+| --- | --- |
+| $`b`$ | $`u,v,w`$ |
+| $`c_{uv}`$ | $`u,v`$ |
+| $`c_{uw}`$ | $`u,w`$ |
+| $`c_{vw}`$ | $`v,w`$ |
 
 On that side, vertices in $`T_2`$ are protected because $`X\subseteq H_3`$. By the consequence of Lemma 3 applied to each pair $`b,c_{ij}`$, every opposite vertex in $`H_2`$ losing a neighbor is of type $`U`$. It has cross-degree at least five, so a failure would require adjacency to all four vertices of $`X`$. An unselected such vertex would be a third common cross-neighbor of $`b,c_{uv}`$ in $`H_2`$, besides $`u,v`$. This contradicts (2). The exchange is therefore valid, contradicting $`X\cap M=\varnothing`$.
 
