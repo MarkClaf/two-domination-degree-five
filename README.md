@@ -14,10 +14,10 @@ The proof uses an elementary maximum-cut argument, improving exchanges, and inde
 
 ## Manuscript
 
-| Language | PDF | LaTeX source |
-| --- | --- | --- |
-| English | [Read the paper](paper/two-domination-en.pdf) | [Source](paper/two-domination-en.tex) |
-| 简体中文 | [阅读论文](paper/two-domination-zh-CN.pdf) | [源码](paper/two-domination-zh-CN.tex) |
+| Language | Read online | Original PDF | LaTeX source |
+| --- | --- | --- | --- |
+| English | [Read the full proof](paper/two-domination-en.md) | [PDF](paper/two-domination-en.pdf) | [Source](paper/two-domination-en.tex) |
+| 简体中文 | [阅读完整证明](paper/two-domination-zh-CN.md) | [PDF](paper/two-domination-zh-CN.pdf) | [源码](paper/two-domination-zh-CN.tex) |
 
 Both editions contain the same self-contained mathematical proof. No computational certificate is a premise of the proof.
 

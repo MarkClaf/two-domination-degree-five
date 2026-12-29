@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250" role="img" aria-labelledby="title desc">
+  <title id="title">Reverse exchange</title>
+  <desc id="desc">Three open vertices u, v, w; four filled vertices b, c_uv, c_uw, c_vw. Each center on the outer triangle is adjacent to its corresponding pair. The central b is adjacent to u, v and w.</desc>
+  <rect width="320" height="250" rx="4" fill="#ffffff"/>
+  <g stroke="#193f56" stroke-width="1.6" fill="none">
+    <path d="M160 28 L35 210 L285 210 Z"/>
+    <path d="M160 28 L160 149 L35 210 M160 149 L285 210"/>
+  </g>
+  <g fill="#fff" stroke="#193f56" stroke-width="1.4">
+    <circle cx="160" cy="28" r="17"/><circle cx="35" cy="210" r="17"/><circle cx="285" cy="210" r="17"/>
+  </g>
+  <g fill="#193f56">
+    <rect x="76" y="104" width="43" height="31" rx="2"/>
+    <rect x="201" y="104" width="43" height="31" rx="2"/>
+    <rect x="138.5" y="194.5" width="43" height="31" rx="2"/>
+    <rect x="138.5" y="133.5" width="43" height="31" rx="2"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" text-anchor="middle" dominant-baseline="central" fill="#193f56">
+    <text x="160" y="28">u</text><text x="35" y="210">v</text><text x="285" y="210">w</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" text-anchor="middle" dominant-baseline="central" fill="#fff">
+    <text x="160" y="149">b</text>
+    <text x="97.5" y="119.5">c<tspan font-size="12" baseline-shift="sub">uv</tspan></text>
+    <text x="222.5" y="119.5">c<tspan font-size="12" baseline-shift="sub">uw</tspan></text>
+    <text x="160" y="210">c<tspan font-size="12" baseline-shift="sub">vw</tspan></text>
+  </g>
+</svg>
